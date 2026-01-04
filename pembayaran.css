@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #111, #000);
+    color: #fff;
+}
+
+/* SECTION */
+.payment-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 15px;
+    text-align: center;
+}
+
+.payment-section h2 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #ffd700;
+}
+
+.desc {
+    font-size: 14px;
+    color: #ddd;
+    margin-bottom: 35px;
+}
+
+/* TITLE */
+.section-title {
+    margin: 35px 0 20px;
+    font-size: 22px;
+    font-weight: 500;
+    color: #f5c76a;
+}
+
+/* GRID – HP 4 KOLOM */
+.payment-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* ITEM */
+.payment-item {
+    background: #151515;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    border-radius: 14px;
+    padding: 12px;
+    transition: 0.3s ease;
+}
+
+.payment-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.25);
+}
+
+/* LOGO SAMA BESAR */
+.payment-item img {
+    width: 100%;
+    height: 60px;
+    object-fit: contain;
+    background: #fff;
+    padding: 6px;
+    border-radius: 8px;
+}
+
+/* NUMBER */
+.number {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #eee;
+}
+
+/* DESKTOP LEBIH RAPI */
+@media (min-width: 768px) {
+    .payment-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .payment-item img {
+        height: 70px;
+    }
+
+    .number {
+        font-size: 13px;
+    }
+}
+
+/* QRIS KHUSUS */
+.payment-box.qris {
+    margin-top: 40px;
+    padding: 30px;
+    background: #1a1a1a;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.payment-box.qris img {
+  width: 100%;
+  max-width: 320px;   /* aman di HP */
+  border-radius: 12px;
+}
+
+.qris-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+
